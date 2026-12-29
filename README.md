@@ -12,6 +12,16 @@
 
 </div>
 
+## 🎬 Watch the teaser
+
+<div align="center">
+
+<a href="https://github.com/kevin-carangeot/hevy-tycoon-app/blob/main/teaser.mp4"><img src="images/teaser.webp" alt="Watch the 24-second teaser" width="270" /></a>
+
+**[▶️ Watch the 24-second teaser](https://github.com/kevin-carangeot/hevy-tycoon-app/blob/main/teaser.mp4)**
+
+</div>
+
 ## 📲 Install
 
 1. On an Android phone, open the [latest release](https://github.com/kevin-carangeot/hevy-tycoon-app/releases/latest) and download the `.apk` file.
