@@ -16,9 +16,9 @@
 
 <div align="center">
 
-<a href="https://github.com/kevin-carangeot/hevy-tycoon-app/blob/main/teaser.mp4"><img src="images/teaser.webp" alt="Watch the 24-second teaser" width="270" /></a>
+<a href="https://kevin-carangeot.github.io/hevy-tycoon-app/teaser.mp4"><img src="images/teaser.webp" alt="Watch the 24-second teaser" width="270" /></a>
 
-**[▶️ Watch the 24-second teaser](https://github.com/kevin-carangeot/hevy-tycoon-app/blob/main/teaser.mp4)**
+**[▶️ Watch the 24-second teaser](https://kevin-carangeot.github.io/hevy-tycoon-app/teaser.mp4)**
 
 </div>
 
